@@ -12,7 +12,7 @@ data = readtable('C:\Users\sathi\OneDrive\Desktop\laptop_backup\PycharmProjects\
 %% 2. Create Mamdani FIS
 fis = mamfis('Name','HeartDiseaseRisk');
 
-inputNames = {'Age','rp','Sex','CP','BP','Cholesterol','FBS','EKG','MaxHR','Exang','Stdep','SlopeST','vesselsfluro','Thallium'};
+inputNames = {'Name','age','Sex','CP','BP','Cholesterol','FBS','EKG','MaxHR','Exang','Stdep','SlopeST','vesselsfluro','Thallium'};
 inputRanges = [29 77; 0 1; 0 4; 94 200; 126 564; 0 1; 0 2; 71 202; 0 1; 0 6.2; 0 2; 0 3; 3 7];
 
 % --- Age (29–77)
